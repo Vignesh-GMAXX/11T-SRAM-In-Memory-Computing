@@ -64,7 +64,7 @@ Takeaways: SS with low VDD and low temperature is the latency worst case and FF 
 
 Array-level operations on the 8×8 11T array (credits as in the deck):
 
-- **BCAM and TCAM search** (Panga Viswanadham): column-wise BCAM search at TT falls from 650 ps with one discharging match line path to 163 ps with four; row-wise TCAM search is 650, 325 and 217 ps for one, two and three paths. Search energy is about **0.4–1.8 fJ per bit** across corners.
+- **BCAM and TCAM search** (Panga Viswanadham): in the slow corner (SS), column-wise BCAM search falls from 650 ps with one discharging match line path to 163 ps with four, and row-wise TCAM search takes 650, 325 and 217 ps for one, two and three paths. At TT the TCAM search takes 246, 123 and 82 ps. Search energy is about **0.4–1.8 fJ per bit** across corners.
 - **In-memory OR and AND logic** (Sonagiri Thoshith): 8×8 OR at TT in 107 ps and 35.6 fJ, AND in 48 ps and 11.8 fJ, with full process, VDD and temperature sweeps.
 - **11T read and 8×8 write/read** (Roshin Gelasious): single-cell read paths and array write/read built from bus-indexed instances.
 
